@@ -1,0 +1,18 @@
+{
+  "name": "stripe_backend",
+  "version": "1.0.0",
+  "description": "Stripe Terminal connection token backend",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "stripe": "^22.1.0"
+  }
+}
